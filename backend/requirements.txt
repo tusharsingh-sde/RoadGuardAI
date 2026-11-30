@@ -2,6 +2,7 @@
 --extra-index-url https://download.pytorch.org/whl/cpu
 torch==2.12.1+cpu
 torchvision==0.27.1+cpu
+lap>=0.5.12
 
 # Core Web Framework
 fastapi==0.115.5
