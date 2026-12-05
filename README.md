@@ -11,6 +11,34 @@ Designed for sub-second (`<1s`) live video inference on serverless CPU infrastru
 
 ---
 
+## Screenshots
+
+### 1. Live Detection Dashboard
+
+Real-time YOLOv11 + ByteTrack inference stream displaying severity counters (`Critical`, `High`, `Medium`), live PWD detection logs with estimated dimensions (`W × B × D`), and running repair cost calculation.
+
+![Live Detection Dashboard](./docs/screenshots/roadguard-ai-1.webp)
+
+### 2. Geospatial Mapping & GeoJSON Export
+
+Interactive Leaflet satellite map plotting color-coded, geotagged potholes along the inspected road stretch, paired with one-click PDF access and GeoJSON export controls.
+
+![Geospatial Mapping and GeoJSON Export](./docs/screenshots/roadguard-ai-2.webp)
+
+### 3. Automated Email Dispatch
+
+Instant HTML summary email sent via Gmail SMTP upon session completion, highlighting total potholes, estimated maintenance cost, session ID, cloud PDF link, and the attached report.
+
+![Automated Email Dispatch](./docs/screenshots/roadguard-ai-3.webp)
+
+### 4. Generated Maintenance PDF Report
+
+Multi-page PDF report hosted on Supabase Storage documenting every unique pothole with cropped visual evidence, model confidence, severity tag, physical dimensions, and itemized repair cost.
+
+![Generated Maintenance PDF Report](./docs/screenshots/roadguard-ai-4.webp)
+
+---
+
 ## Architecture
 
 ```mermaid
